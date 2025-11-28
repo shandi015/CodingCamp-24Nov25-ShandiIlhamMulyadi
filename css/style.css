@@ -1,0 +1,50 @@
+header {
+    color: #502b0f;
+}
+
+body {
+    min-height: 100vh;
+    align-content: center;
+    justify-items: center;
+    background-color: #fbeed7;
+}
+
+main {
+    background-color: #502b0f;
+    border-radius: 10%;
+    padding: 4%
+}
+
+input {
+    margin-bottom: auto;
+    background-color: #fbeed7;
+    border-color: #CE8540;
+    box-shadow: 0 2px 2px #CE8540;
+}
+
+.cream {
+    color: #fbeed7;
+}
+
+.coklat {
+    color: #502b0f;
+}
+
+.coklat-dua {
+    color: #CE8540;
+}
+
+.hitam {
+    color: black;
+}
+
+.bt-coklat {
+    background-color: #CE8540;
+    border-color: #fbeed7;
+    color:#fbeed7;
+}
+
+.bt-clear {
+    border-color: #fbeed7;
+    color: #fbeed7;
+}
